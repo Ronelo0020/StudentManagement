@@ -1,0 +1,16 @@
+{
+    "name": "ronelo/student-management",
+    "description": "Syntax is my pure soulmate",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Ronelo\\StudentManagement\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ronelo D."
+        }
+    ],
+    "require": {}
+}
